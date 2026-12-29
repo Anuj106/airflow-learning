@@ -1,0 +1,6 @@
+.env
+logs/
+config/airflow.cfg
+__pycache__/
+*.pyc
+.DS_Store
